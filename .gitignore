@@ -1,0 +1,9 @@
+# Build outputs
+Debug/
+*.o
+*.elf
+*.map
+*.list
+*.d
+*.su
+*.cyclo
